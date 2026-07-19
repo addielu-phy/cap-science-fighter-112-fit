@@ -1,0 +1,226 @@
+{
+  "assets/questions/q001.webp": {
+    "bytes": 31394,
+    "sha256": "97a4a30e09a2222dff5f788c69927e77622466885f3c81c16625032e0749d251",
+    "width": 1276,
+    "height": 290,
+    "format": "WEBP"
+  },
+  "assets/questions/q003.webp": {
+    "bytes": 44030,
+    "sha256": "0b541d4e8701a189f08bb619213501734177d0813bcf5d0152c5b02c2404f572",
+    "width": 1276,
+    "height": 345,
+    "format": "WEBP"
+  },
+  "assets/questions/q004.webp": {
+    "bytes": 35272,
+    "sha256": "978b53170afad38a54ac9dec6a9833727bee57c70bae011ed9feef86d34a0eaa",
+    "width": 1276,
+    "height": 330,
+    "format": "WEBP"
+  },
+  "assets/questions/q006.webp": {
+    "bytes": 58936,
+    "sha256": "ddef8ee74cda0085af3e7a7c6494825cd6c263315c0a172fffd67a808cd56264",
+    "width": 1276,
+    "height": 417,
+    "format": "WEBP"
+  },
+  "assets/questions/q008.webp": {
+    "bytes": 45896,
+    "sha256": "f20099a24a092d523ecdfdc5a7463e9665de68a71b34ed6bf7731273d6d25f63",
+    "width": 1276,
+    "height": 343,
+    "format": "WEBP"
+  },
+  "assets/questions/q009.webp": {
+    "bytes": 78068,
+    "sha256": "4a177155fe25a09cc9053def009ba9f19a31a907cad2ac3c99298142d4b2764a",
+    "width": 1276,
+    "height": 380,
+    "format": "WEBP"
+  },
+  "assets/questions/q011.webp": {
+    "bytes": 84038,
+    "sha256": "795c7d756d6d89180984b5e338766306cabdc6a53ead18b4084961ff61ad6910",
+    "width": 1276,
+    "height": 803,
+    "format": "WEBP"
+  },
+  "assets/questions/q012.webp": {
+    "bytes": 48054,
+    "sha256": "1b7f70a183ba91c576421d324f017eb83b91c089e4e58f0a8dacd6c68984ce9e",
+    "width": 1276,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "assets/questions/q013.webp": {
+    "bytes": 84766,
+    "sha256": "600e5f1fb2571eecb160bf5be20307bf34eb8543b9d2721e27574a4fc3347b98",
+    "width": 1276,
+    "height": 873,
+    "format": "WEBP"
+  },
+  "assets/questions/q014.webp": {
+    "bytes": 56904,
+    "sha256": "75ce1c0edbedb302a02fcd35a7e0882643de1e4e1486317f52e02665218d01f3",
+    "width": 1276,
+    "height": 342,
+    "format": "WEBP"
+  },
+  "assets/questions/q016.webp": {
+    "bytes": 36172,
+    "sha256": "fdff3da327159ad37fbb1531e33c50385fa7586c796aaa19b4f85641c7ce1bf6",
+    "width": 1276,
+    "height": 209,
+    "format": "WEBP"
+  },
+  "assets/questions/q017.webp": {
+    "bytes": 35436,
+    "sha256": "99ea3237d271f263d52c0e0a9c677ac1bab0e00f2decdb17e5630ad06feef2dc",
+    "width": 1276,
+    "height": 244,
+    "format": "WEBP"
+  },
+  "assets/questions/q020.webp": {
+    "bytes": 57682,
+    "sha256": "d310976682ec8626938d83c7933a29e2b3815c1881f4f96c378acdce63a112ea",
+    "width": 1276,
+    "height": 392,
+    "format": "WEBP"
+  },
+  "assets/questions/q022.webp": {
+    "bytes": 61622,
+    "sha256": "379582148ac3ec3699571d1f38b25a358684a608df2a0da06c20e39e82e611ae",
+    "width": 1276,
+    "height": 450,
+    "format": "WEBP"
+  },
+  "assets/questions/q024.webp": {
+    "bytes": 79332,
+    "sha256": "d2a850c487448a97f669fd442cb2d06ef648afc68f7b5c037cc70be8939d64de",
+    "width": 1276,
+    "height": 491,
+    "format": "WEBP"
+  },
+  "assets/questions/q025.webp": {
+    "bytes": 80888,
+    "sha256": "d0ef9db7c65a2923e84ab5f29b15066df942780cf48d1041402e906344c169cb",
+    "width": 1276,
+    "height": 506,
+    "format": "WEBP"
+  },
+  "assets/questions/q026.webp": {
+    "bytes": 73336,
+    "sha256": "72fca7cb462d4326acc4ea4102beebd957ebec597cd6c459b588cd1fd0ad0340",
+    "width": 1276,
+    "height": 372,
+    "format": "WEBP"
+  },
+  "assets/questions/q027.webp": {
+    "bytes": 44098,
+    "sha256": "c0eeb15c9003cd26682441f384ace40a3072f17a5b821b4810183e46bb470483",
+    "width": 1276,
+    "height": 381,
+    "format": "WEBP"
+  },
+  "assets/questions/q030.webp": {
+    "bytes": 93704,
+    "sha256": "f3ea2d0d5ecbccdd8538e222f5427658c58858755a9cbbcd4642733526959bb1",
+    "width": 1276,
+    "height": 730,
+    "format": "WEBP"
+  },
+  "assets/questions/q031.webp": {
+    "bytes": 55902,
+    "sha256": "9bff657e30d436fde706a6694307e3fc136f17622214834126b7cbe4bf201380",
+    "width": 1276,
+    "height": 384,
+    "format": "WEBP"
+  },
+  "assets/questions/q032.webp": {
+    "bytes": 89036,
+    "sha256": "2995b0a2a19028bfd541f0d0b5f48369c1f1518959244024cb8b57e4feef7d81",
+    "width": 1276,
+    "height": 897,
+    "format": "WEBP"
+  },
+  "assets/questions/q033.webp": {
+    "bytes": 60576,
+    "sha256": "81e30bdd99e4eff7d106307ccb0451d0c69fd452ebc69bf25988a88fd665b4df",
+    "width": 1276,
+    "height": 502,
+    "format": "WEBP"
+  },
+  "assets/questions/q035.webp": {
+    "bytes": 48254,
+    "sha256": "5fda123ef9c5e73115ac01daa4380e4f436d7d86dc94ae10cb3f7b2e91578df7",
+    "width": 1276,
+    "height": 438,
+    "format": "WEBP"
+  },
+  "assets/questions/q038.webp": {
+    "bytes": 59114,
+    "sha256": "40d1b4398839261466eea314738155805ab300e0af4436f11f3aa4a54a615d52",
+    "width": 1276,
+    "height": 321,
+    "format": "WEBP"
+  },
+  "assets/questions/q040.webp": {
+    "bytes": 101230,
+    "sha256": "d56bc215d2566d97f1527151fb94ae5e70369f76be9abdc41009c80bf96ccaaf",
+    "width": 1276,
+    "height": 477,
+    "format": "WEBP"
+  },
+  "assets/questions/q041.webp": {
+    "bytes": 72486,
+    "sha256": "444cf8fb461aac5307f777d13c1fd9591851f29fa856e5c47004b6f766277077",
+    "width": 1276,
+    "height": 617,
+    "format": "WEBP"
+  },
+  "assets/questions/q043.webp": {
+    "bytes": 48530,
+    "sha256": "bb19400850de460ed3ce11605e4172c00fc269940e687e8301c4452eddba830c",
+    "width": 1276,
+    "height": 343,
+    "format": "WEBP"
+  },
+  "assets/questions/q044.webp": {
+    "bytes": 26264,
+    "sha256": "dfb3a246756e6ac9bce2a880c8a723dc5025aa831f4029839f0dce2080be24e2",
+    "width": 1276,
+    "height": 294,
+    "format": "WEBP"
+  },
+  "assets/questions/q047.webp": {
+    "bytes": 51926,
+    "sha256": "44f3bcc2cf9f51ecbba84e6f244679bee5b31846abe7cbbfb6f626d17e2daa1c",
+    "width": 1276,
+    "height": 362,
+    "format": "WEBP"
+  },
+  "assets/questions/q048.webp": {
+    "bytes": 156646,
+    "sha256": "c2c218d9f5728cbd9bc20efd36d65da9c688568a69e1b2094bdcf03b9c3c4020",
+    "width": 1276,
+    "height": 951,
+    "format": "WEBP"
+  },
+  "assets/questions/context-G43_44.webp": {
+    "bytes": 102312,
+    "sha256": "9ceb275502dc6c8a6fe64d660254d82e187cc37443c7575abcf4f66d2ee5abfa",
+    "width": 1276,
+    "height": 644,
+    "format": "WEBP"
+  },
+  "assets/questions/context-G47_48.webp": {
+    "bytes": 73966,
+    "sha256": "498df020f84f94056c01951f8686e43f4d3f2ec366862a46fbcc541ed07aa41f",
+    "width": 1276,
+    "height": 589,
+    "format": "WEBP"
+  }
+}
